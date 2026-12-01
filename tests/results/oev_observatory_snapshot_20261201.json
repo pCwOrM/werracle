@@ -1,0 +1,69 @@
+{
+  "schema_version": "werracle.oev_observatory_snapshot.v2",
+  "captured_utc": "2026-12-01T21:13:06Z",
+  "mode": "SHADOW_READ_ONLY",
+  "live_mainnet_tx_sent": 0,
+  "aave_v3_rolling_7d": {
+    "window": "7d_rolling_ending_2026-12-01T21:13:06Z",
+    "chains_monitored": 12,
+    "chains": [
+      {"chain": "ethereum", "liquidations": 37, "meaningful_ge5": 18, "gross_bonus_usd": 125815.7, "open_race_usd": 125815.7, "svr_share_pct": 0.0, "top1_winner_wins": 4, "top1_share_pct": 22.2},
+      {"chain": "base", "liquidations": 16, "meaningful_ge5": 7, "gross_bonus_usd": 1302.2, "open_race_usd": 25.2, "svr_share_pct": 85.7, "top1_winner_wins": 6, "top1_share_pct": 85.7},
+      {"chain": "arbitrum", "liquidations": 30, "meaningful_ge5": 8, "gross_bonus_usd": 571.3, "open_race_usd": 90.6, "svr_share_pct": 75.0, "top1_winner_wins": 6, "top1_share_pct": 75.0},
+      {"chain": "polygon", "liquidations": 15, "meaningful_ge5": 5, "gross_bonus_usd": 462.0, "open_race_usd": 462.0, "svr_share_pct": 0.0, "top1_winner_wins": 2, "top1_share_pct": 40.0},
+      {"chain": "avalanche", "liquidations": 1, "meaningful_ge5": 1, "gross_bonus_usd": 82.3, "open_race_usd": 82.3, "svr_share_pct": 0.0, "top1_winner_wins": 1, "top1_share_pct": 100.0},
+      {"chain": "bnb", "liquidations": 3, "meaningful_ge5": 1, "gross_bonus_usd": 30.5, "open_race_usd": 30.5, "svr_share_pct": 0.0, "top1_winner_wins": 1, "top1_share_pct": 100.0},
+      {"chain": "scroll", "liquidations": 7, "meaningful_ge5": 3, "gross_bonus_usd": 16.3, "open_race_usd": 16.3, "svr_share_pct": 0.0, "top1_winner_wins": 1, "top1_share_pct": 33.3},
+      {"chain": "sonic", "liquidations": 1, "meaningful_ge5": 1, "gross_bonus_usd": 5.6, "open_race_usd": 5.6, "svr_share_pct": 0.0, "top1_winner_wins": 1, "top1_share_pct": 100.0},
+      {"chain": "linea", "liquidations": 2, "meaningful_ge5": 0, "gross_bonus_usd": 0.0, "open_race_usd": 0.0, "svr_share_pct": null, "note": "dust_only"},
+      {"chain": "celo", "liquidations": 0, "meaningful_ge5": 0, "gross_bonus_usd": 0.0, "open_race_usd": 0.0, "svr_share_pct": null},
+      {"chain": "gnosis", "liquidations": 0, "meaningful_ge5": 0, "gross_bonus_usd": 0.0, "open_race_usd": 0.0, "svr_share_pct": null},
+      {"chain": "optimism", "liquidations": 0, "meaningful_ge5": 0, "gross_bonus_usd": 0.0, "open_race_usd": 0.0, "svr_share_pct": null, "note": "public_rpc_403_observed"}
+    ]
+  },
+  "morpho_blue_shadow": {
+    "window_start_utc": "2026-11-26T05:41:25Z",
+    "window_end_utc": "2026-12-01T21:12:25Z",
+    "duration_days": 5.65,
+    "ethereum_l1": {
+      "markets_monitored": 1130,
+      "positions_tracked": 5636,
+      "hot_positions": 1648,
+      "liquid_excl_2_illiquid": {
+        "real_liquidations": 571,
+        "meaningful_ge5": 243,
+        "gross_bonus_usd": 899128.54,
+        "decided_pre_or_same_block": 212,
+        "gate_a_capture_pct": 87.2
+      },
+      "inclusive_all_markets": {
+        "real_liquidations": 624,
+        "meaningful_ge5": 278,
+        "gross_bonus_usd": 909156.13,
+        "decided_pre_or_same_block": 247,
+        "gate_a_capture_pct": 88.8
+      },
+      "median_profit_match_ratio": 1.0
+    },
+    "base": {
+      "markets_monitored": 214,
+      "positions_tracked": 49630,
+      "hot_positions": 417,
+      "real_liquidations": 93,
+      "gross_bonus_usd": 7188.13,
+      "winnable_open_race_count": 80,
+      "winnable_open_race_usd": 1935.32,
+      "svr_count": 13,
+      "svr_share_of_count_pct": 14.0,
+      "flagged_leads_n": 5,
+      "flagged_wins_before_competitor": 5,
+      "median_lead_ms": 2937.9,
+      "decision_compute_ms": 12.88
+    }
+  },
+  "phase2_sequencer_decoders": {
+    "arbitrum_one": {"decision_compute_ms": 0.42, "self_verified": "25248/25250"},
+    "base": {"decision_compute_ms": 0.23, "self_verified": "4373/4375"}
+  },
+  "security_policy": "sanitized_aggregated_snapshot; zero_raw_addresses; zero_internal_paths"
+}
