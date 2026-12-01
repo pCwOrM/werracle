@@ -424,6 +424,17 @@
 
     <div class="endpoint-card">
       <div class="endpoint-header">
+        <span class="badge badge-get">GET</span>
+        <span class="endpoint-url">https://api.werracle.com/v1/radar/opportunities/competition-map</span>
+      </div>
+      <p style="color:var(--text-muted); font-size:0.9rem;">
+        <strong>12-Chain Aave &amp; Morpho Blue OEV Competition, SVR Share &amp; Routing Map (Pro+ &bull; $199/30d):</strong> Aggregated, sanitized competition intelligence combining 12-chain Aave v3 open-race vs. Chainlink SVR dominance with Ethereum L1 &amp; Base Morpho Blue telemetry and machine-readable <code>recommended_routing</code> priorities (<code>L1_PRIVATE_BUNDLE</code>, <code>SVR_SOLVER</code>, <code>OPEN_RACE</code>, <code>OPEN_RACE_AND_SVR</code>) for autonomous liquidators. Zero raw addresses or internal paths exposed.
+      </p>
+      <pre><code>curl -s -H "X-API-Key: $WERRACLE_KEY" "https://api.werracle.com/v1/radar/opportunities/competition-map?window=7d"</code></pre>
+    </div>
+
+    <div class="endpoint-card">
+      <div class="endpoint-header">
         <span class="badge badge-get">SSE / GET</span>
         <span class="endpoint-url">https://api.werracle.com/v1/radar/stream/oracle-shocks</span>
       </div>
