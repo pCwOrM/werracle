@@ -68,7 +68,7 @@ Decentralized finance (DeFi) protocols face a severe storage and latency barrier
 \vspace{0.12cm}
 \noindent\textbf{Keywords:} On-Chain AI, Constant-Storage Procedural Synthesis, EVM Smart Contracts, $\mathbb{Z}/9\mathbb{Z}$ Modular Residue Ring, Uniswap v4 Fee Adapters, Oracle Extractable Value (OEV), Chainlink SVR, Morpho Blue, Lean~4 Formal Models.
 
-{\renewcommand{\thefootnote}{}\footnotetext{Source-available contracts (BSL-1.1), Lean~4 models, gas profiles, and observatory snapshot: \url{https://github.com/pCwOrM/werracle} and Concept DOI \texttt{10.5281/zenodo.22942598} (\texttt{arXiv:2609.30719}; \texttt{SSRN 7626279}). API docs: \url{https://werracle.io/apidocs.html}; live radar: \url{https://radar.werracle.com}. Companion theoretical foundations: FNS~v4.0 \cite{dagli2026fns}, OED~v4.0 \cite{dagli2026oed}, WERR Map~v3.0 \cite{dagli2026werrmap}.}}
+{\renewcommand{\thefootnote}{}\footnotetext{Source-available contracts (BSL-1.1), Lean~4 models, gas profiles, and observatory snapshot: \url{https://github.com/pCwOrM/werracle} and Zenodo v2.0 \texttt{10.5281/zenodo.24732862} (Concept \texttt{22942598}; \texttt{arXiv:2609.30719}; \texttt{SSRN 7626279}). API docs: \url{https://werracle.io/apidocs.html}; live radar: \url{https://radar.werracle.com}. Companion theoretical foundations: FNS~v4.0 \cite{dagli2026fns}, OED~v4.0 \cite{dagli2026oed}, WERR Map~v3.0 \cite{dagli2026werrmap}.}}
 
 \section{Introduction}
 The economic security of decentralized finance (DeFi) relies on atomic state transitions within deterministic block intervals \cite{wood2014ethereum, werner2022sok}. In automated market makers (AMMs) and lending markets, adversaries routinely execute uncollateralized flash-loan manipulations, predatory sandwich ordering, and cross-venue arbitrage inside a single transaction \cite{daian2020flash, qin2021attacking, qin2022quantifying, perez2021smart}, while passive liquidity providers suffer structural Loss-Versus-Rebalancing (LVR) whenever swap fees fail to track instantaneous volatility \cite{milionis2023automated, nadkarni2024adaptive, campbell2025optimal}.
@@ -300,7 +300,7 @@ Werracle v2.0 demonstrates an empirically verified 92.49\% reduction in EVM proc
 All source-available core artifacts (BSL-1.1), Lean~4 proofs, gas benchmarks, and the sanitized OEV snapshot are accessible at:
 \begin{itemize}
     \item \textbf{Core Repository (BSL-1.1):} \url{https://github.com/pCwOrM/werracle}
-    \item \textbf{Zenodo Archive (Concept DOI):} \url{https://doi.org/10.5281/zenodo.22942598}
+    \item \textbf{Zenodo Archive (v2.0 / Concept):} \url{https://doi.org/10.5281/zenodo.24732862} $\cdot$ \url{https://doi.org/10.5281/zenodo.22942598}
     \item \textbf{Preprints:} \url{https://arxiv.org/abs/2609.30719} $\cdot$ \url{https://papers.ssrn.com/abstract=7626279}
     \item \textbf{Live Risk Radar \& API Docs:} \url{https://radar.werracle.com} $\cdot$ \url{https://werracle.io/apidocs.html}
     \item \textbf{Intellectual Property:} Filed under Turkish Patent Applications TR~2026/016285, TR~2026/016633, and TR~2026/020266 \cite{turkpatent2026werr} (ITouch Systems, \c{C}ukurova University Technopark).
