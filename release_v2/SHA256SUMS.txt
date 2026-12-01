@@ -1,0 +1,5 @@
+653b31ace54d5e2d5c23e694c07dfc0e9ed6a43799d448f94dca15d36a2165f2  UPLOAD_GUIDE_ZENODO_ARXIV_SSRN.md  (4926 bytes)
+f4ef19d748e716bb196e8f34ed08cfcdd3de99e17194fbd854d3c1aea400891c  werracle_arxiv_v2_package.tar.gz  (145978 bytes)
+5df4317ad96e1d7fde6ad2a7cf196cc2447e100cd26e018b6d84402d601c209b  Werracle_EVM_AI_Oracle_Research_Paper.pdf  (283730 bytes)
+5df4317ad96e1d7fde6ad2a7cf196cc2447e100cd26e018b6d84402d601c209b  Werracle_v2.0_SSRN_7626279_CameraReady.pdf  (283730 bytes)
+5ed93820fcc8cf1d30460a40a388e408e0d3c9ef89f0ce0067ebd856368152cd  zenodo_bundle_werracle_v2.0.zip  (534881 bytes)
