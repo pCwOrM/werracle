@@ -44,9 +44,18 @@
 
 ---
 
-## Step 3 — SSRN Revision (`abstract=7626279`) [DO LAST]
+## Step 3 — SSRN Revision (`abstract=7626279`) [WAITING FOR `arXiv:submit/8460623` -> `2609.30719v2` LIVE]
 
+**Status (2026-12-02):**
+- Step 1 Zenodo v2.0: **PUBLISHED LIVE** — `https://doi.org/10.5281/zenodo.24732862` (Concept `10.5281/zenodo.22942598`)
+- Step 2 arXiv v2 Replacement: **SUBMITTED** — `submit/8460623` (Replacement of `2609.30719`, clean `pdflatex` build)
+- Step 3 SSRN `7626279`: **READY & WAITING** for `2609.30719v2` announcement (~24h)
+
+Once `https://arxiv.org/abs/2609.30719` shows `v2`:
 1. Open SSRN Author Dashboard -> **`Abstract ID 7626279`** -> **Revise / Upload New Version**.
-2. Upload **`release_v2/Werracle_v2.0_SSRN_7626279_CameraReady.pdf`** (final PDF after Step 2 so both the live Zenodo v2.0 Version DOI and `arXiv:2609.30719v2` are embedded).
-3. Update Title, Abstract, Affiliations (ITouch Systems, Cukurova University Technopark; Anadolu University; Mersin University; Toros University), and Keywords to match `main.tex`.
-4. Submit revision and verify `DISTRIBUTED` status.
+2. Upload: `C:\Users\maat\Documents\antigravity\werracle\release_v2\Werracle_v2.0_SSRN_7626279_CameraReady.pdf` (`301,014` bytes, `sha256: acfeab5b32d47bf1...` — already embeds live `10.5281/zenodo.24732862` and `arXiv:2609.30719`).
+3. **Title:** `Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models`
+4. **Authors (SSRN online ASCII):** `Volkan Dagli` (`Anadolu University`; `ITouch Systems, Cukurova University Technopark`), `Zerrin Dagli` (`Mersin University`), `Daghan Dagli` (`Toros University`).
+5. **Abstract:** Copy the exact clean ASCII abstract used in `arXiv:submit/8460623`.
+6. **Keywords:** `On-Chain AI, Constant-Storage Procedural Synthesis, EVM Smart Contracts, Z/9Z Modular Residue Ring, Uniswap v4 Hooks, Oracle Extractable Value (OEV), Chainlink SVR, Morpho Blue, Lean 4 Formal Verification, DeFi Security`
+7. Submit revision and verify `DISTRIBUTED` status; then sync `corpus.html`, `werr.io/#corpus`, and `@pCwOrM` profile README with `10.5281/zenodo.24732862` and `arXiv:2609.30719v2`.

@@ -46,3 +46,8 @@ id_ed25519*
 # Internal mail / outreach logs
 mail.json
 tests/results/*dispatch_log*.json
+
+# Local packaging archives & build PDFs
+*.zip
+*.tar.gz
+arxiv/main.pdf
