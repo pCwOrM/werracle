@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, formal proofs, or empirical datasets in your research, please cite our canonical works below."
 type: software
-title: "Werracle: Sub-Cent Intra-Block AI Reflex Oracles, Flash-Loan Circuit Breakers, and Empirical OEV Telemetry"
+title: "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models"
 abstract: "Zero-storage fixed-point (Q16.16) on-chain AI decision oracle executing inside a single 32-byte EVM storage slot or 251-bit Starknet felt252, accompanied by empirical Base SVR and Ethereum L1 liquidation telemetry."
 authors:
   - family-names: "Dagli"
@@ -20,14 +20,14 @@ repository-code: "https://github.com/pCwOrM/werracle"
 url: "https://werr.io"
 doi: "10.5281/zenodo.22942598"
 version: "2.1.0"
-date-released: "2026-10-25"
+date-released: "2026-12-02"
 license: "LicenseRef-BSL-1.1"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.22942598"
     description: "CERN Zenodo Concept DOI (Always resolves to the latest version)"
   - type: doi
-    value: "10.5281/zenodo.22942599"
+    value: "10.5281/zenodo.24732862"
     description: "CERN Zenodo Version-Pinned DOI"
   - type: other
     value: "TR 2026/016285"
