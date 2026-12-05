@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, formal proofs, or empirical datasets in your research, please cite our canonical works below."
 type: software
 title: "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models"
-abstract: "Zero-storage fixed-point (Q16.16) on-chain AI decision oracle executing inside a single 32-byte EVM storage slot or 251-bit Starknet felt252, accompanied by empirical Base SVR and Ethereum L1 liquidation telemetry."
+abstract: "Constant-storage fixed-point (Q16.16) on-chain AI decision oracle executing inside a single 32-byte EVM storage slot or 251-bit Starknet felt252, accompanied by empirical Base SVR and Ethereum L1 liquidation telemetry."
 authors:
   - family-names: "Dagli"
     given-names: "Volkan"
@@ -41,7 +41,7 @@ identifiers:
 keywords:
   - "procedural boundary dynamics"
   - "polynomial escape dynamics"
-  - "zero-storage neural synthesis"
+  - "constant-storage neural synthesis"
   - "lean4 formal verification"
   - "on-chain ai oracle"
   - "werr"

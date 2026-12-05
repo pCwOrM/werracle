@@ -77,7 +77,7 @@ Decentralized finance (DeFi) protocols face a fundamental trilemma between **ora
 2. **Deep Neural Inference:** Generative LLMs and multi-layer neural networks cannot be computed on-chain; evaluating gigabytes of float weights in EVM bytecode exceeds block gas limits by several orders of magnitude.
 
 **Werracle** breaks this barrier by porting the **WERR** procedural fractal reflex engine into native EVM bytecode:
-* **Zero-Storage Footprint:** Requires **0 bytes** of state storage for neural weights. Decision boundaries are geometric invariants computed on the fly.
+* **Constant-Storage Footprint:** Requires **0 bytes** of state storage for neural weights. Decision boundaries are geometric invariants computed on the fly.
 * **Deterministic Q16.16 Fixed-Point Math:** Employs fixed-point polynomial escape dynamics ($z_{n+1} = z_n^2 + c$) to derive non-linear fractal decision boundaries directly in optimized Solidity assembly.
 * **Sub-Block Execution Latency:** Computes full reflex verification in **$< 42,000$ gas** on Ethereum L1 and sub-cent transaction costs on Base / Arbitrum L2s.
 
@@ -92,7 +92,7 @@ Decentralized finance (DeFi) protocols face a fundamental trilemma between **ora
                           ▼
        ┌──────────────────────────────────────┐
        │       WerracleCore (On-Chain)        │
-       │   Q16.16 Fixed-Point Fractal Engine  │  ◄── Zero Storage Weights
+       │   Q16.16 Fixed-Point Fractal Engine  │  ◄── Constant-Storage Weights
        │          Gas: ~38,500 units          │
        └──────────────────┬───────────────────┘
                           │
@@ -152,7 +152,7 @@ contract SafeVault {
     }
 
     function executeProtectedAction(bytes32 stateHash, int64 riskScoreFP) external payable {
-        // Query the zero-storage reflex oracle in the same transaction (~20.7k gas)
+        // Query the constant-storage reflex oracle in the same transaction (~20.7k gas)
         (bool allowed, ) = oracle.decideNoul{value: msg.value}(stateHash, riskScoreFP);
         
         require(allowed, "Werracle: Emergency volatility reflex triggered");
@@ -212,7 +212,7 @@ Werracle represents the decentralized execution tier of the WERR foundational ar
                           ┌─────────────────────────────┐
                           │            WERR             │
                           │   Core Mathematical Engine  │
-                          │  Zero-Memory System-1 Reflex │
+                          │  Constant-Storage System-1 Reflex │
                           └──────────────┬──────────────┘
                                          │
                  ┌───────────────────────┴───────────────────────┐
@@ -225,7 +225,7 @@ Werracle represents the decentralized execution tier of the WERR foundational ar
   └─────────────────────────────┘                 └─────────────────────────────┘
 ```
 
-* **[`werr`](https://github.com/pCwOrM/werr):** The core zero-memory fractal reflex engine and Lean 4 formally verified mathematical proofs.
+* **[`werr`](https://github.com/pCwOrM/werr):** The core constant-storage fractal reflex engine and Lean 4 formally verified mathematical proofs.
 * **`werracle`:** On-chain Solidity implementations, NEAR / Aurora Intent Guards, Uniswap v4 hooks, and decentralized risk radar ([werracle.io](https://werracle.io)).
 * **[`answerr`](https://github.com/pCwOrM/answerr):** Natural language dual-cognition workspace connecting System-2 deliberation to deterministic reflex execution.
 * **[`hermes-werracle-guard`](https://github.com/pCwOrM/hermes-werracle-guard):** Autonomous EVM pre-execution circuit breaker (`pre_tool_call`) and transaction simulation plugin for Nous Research Hermes Agent.
@@ -239,7 +239,7 @@ If you cite or replicate this research in scientific publications, please use th
 ```bibtex
 @article{dagli2026werracle,
   author       = {Dagli, Volkan and Dagli, Zerrin and Dagli, Daghan},
-  title        = {{Werracle: Zero-Storage On-Chain AI Decision Oracle via Procedural Fractal Dynamics}},
+  title        = {{Werracle: Constant-Storage On-Chain AI Decision Oracle via Procedural Fractal Dynamics}},
   journal      = {arXiv preprint arXiv:2609.30719},
   year         = {2026},
   doi          = {10.48550/arXiv.2609.30719},
@@ -268,7 +268,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 | **02** | **Paper 2: OED** | Orbital Error Dynamics, Ephemeral Parameter Resonance & CD4+ Gating (v2) | [**`10.5281/zenodo.22896855`**](https://doi.org/10.5281/zenodo.22896855) | [`10.5281/zenodo.22900465`](https://doi.org/10.5281/zenodo.22900465) | [`arXiv:2609.30115`](https://arxiv.org/abs/2609.30115) • [🤗 HF Paper](https://huggingface.co/papers/2609.30115) *(Verified)* • `TR 2026/016285` | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) |
 | **03** | **Paper 3: WERR Map (v3.0)** | Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains | [**`10.5281/zenodo.22867425`**](https://doi.org/10.5281/zenodo.22867425) | [`10.5281/zenodo.24664572`](https://doi.org/10.5281/zenodo.24664572) | [`arXiv:2609.25498`](https://arxiv.org/abs/2609.25498) • [🤗 HF Paper](https://huggingface.co/papers/2609.25498) • [🤗 HF Dataset](https://huggingface.co/datasets/pCwOrM/werr_open_decisions) | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/answerr`](https://github.com/pCwOrM/answerr) |
 | **04** | **Paper 4: Werracle** | Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance & Formal Models (v2.0) | [**`10.5281/zenodo.22942598`**](https://doi.org/10.5281/zenodo.22942598) | [`10.5281/zenodo.24732862`](https://doi.org/10.5281/zenodo.24732862) | [`arXiv:2609.30719`](https://arxiv.org/abs/2609.30719) • [**SSRN: 7626279**](https://papers.ssrn.com/abstract=7626279) • [🤗 HF Paper](https://huggingface.co/papers/2609.30719) | [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) • [`pCwOrM/werrealm`](https://github.com/pCwOrM/werrealm) |
-| **05** | **Paper 5: Formal Lean 4** | Zero-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
+| **05** | **Paper 5: Formal Lean 4 (v3)** | Constant-Storage Procedural Synthesis: Lean 4 Verification & Bare-Metal Gauntlet Validation (v3) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.24856848`](https://doi.org/10.5281/zenodo.24856848) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4.21 (`20 Core Zero-Dep Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
 | **06** | **Paper 6: GAP-Lean4** | Machine-Checked Computational Group Theory: Schreier-Sims & BSGS Sifting (v1) | [**`10.5281/zenodo.23045503`**](https://doi.org/10.5281/zenodo.23045503) | [`10.5281/zenodo.23045504`](https://doi.org/10.5281/zenodo.23045504) | [`arXiv:2609.38492`](https://arxiv.org/abs/2609.38492) • [🤗 HF Paper](https://huggingface.co/papers/2609.38492) • **Lean 4 (`35 Theorems, 0 sorry`)** | [`pCwOrM/gap-lean4-port`](https://github.com/pCwOrM/gap-lean4-port) |
 | **07** | **Paper 7: Black Hole v5** | Unitary Black Hole Page Curve via Dynamical Horizon Orbifolds & GKP Stabilizers (v5) | [**`10.5281/zenodo.22961999`**](https://doi.org/10.5281/zenodo.22961999) | [`10.5281/zenodo.23072120`](https://doi.org/10.5281/zenodo.23072120) | `S(t=1) = 0.00` · `Tr(ρ²) = 1.00` · `R² = 0.9822` · **573× Stress Quench** • **Lean 4 (`10 Theorems`)** | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) • [`pCwOrM/werr`](https://github.com/pCwOrM/werr) |
 | **08** | **Paper 8: WerrSoma** | Bio-Synthetic Neuromorphic Interfacing with 158K-Neuron *Drosophila* Connectome (v2) | [**`10.5281/zenodo.22996625`**](https://doi.org/10.5281/zenodo.22996625) | [`10.5281/zenodo.23072929`](https://doi.org/10.5281/zenodo.23072929) | `arXiv:submit/8161759` • [Live 3D Portal (`werrsoma.answerr.me`)](https://werrsoma.answerr.me/) • `TR 2026/016633` | [`Lexovian/WerrSoma`](https://github.com/Lexovian/WerrSoma) |
@@ -295,7 +295,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
   * **Holomorphic Collatz Dynamics (`CollatzAttractor.lean`):** 20 theorems/lemmas (`0 sorry`) certifying multiplier cohomology invariance ($\mu_f(\{1,2\}) = 3/4 < 1$), Koenigs linearization jets, negative Schwarzian derivative, and 2-adic Haar–Fatou resonance ([`arXiv:2611.11641`](https://arxiv.org/abs/2611.11641) • [`10.5281/zenodo.24060394`](https://doi.org/10.5281/zenodo.24060394)).
   * **General Divisor Theorem (`GDT v3.0`):** 81 theorems/lemmas (`0 sorry`) formalizing Dan Hawkley's residue density framework ([`10.5281/zenodo.23316068`](https://doi.org/10.5281/zenodo.23316068)).
   * **Computational Group Theory (`gap-lean4-port`):** 35 theorems (`0 sorry`) formalizing Charles Sims' Schreier-Sims stabilizer chains (`GAP-0299`), backtrack ordered partitions (`GAP-0332`), and modular ring inverses (`GAP-0331`) ([`arXiv:2609.38492`](https://arxiv.org/abs/2609.38492)).
-  * **Procedural Boundary Synthesis & EVM/Cairo Fixed-Point Bounds:** 40+10 theorems (`WerracleProof.lean`, `0 sorry`) verifying `ZMod 9` ($\mathbb{Z}/9\mathbb{Z}$) principal ideal closure ($\mathcal{I}_3 = \{0,3,6\}$), Q16.16 overflow safety, and unitary Page curve S-matrix conservation ([`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066)).
+  * **Procedural Boundary Synthesis & EVM Fixed-Point Bounds (Paper 5 v3):** 20 zero-dep core theorems (`WerracleProofV3.lean`, Lean 4.21.0, `0 sorry`) + extended lemmas verifying `ZMod 9` ($\mathbb{Z}/9\mathbb{Z}$) principal ideal closure ($\mathcal{I}_3 = \{0,3,6\}$), inductive loop-invariant Q16.16 `int64` overflow safety, and calibrated EVM opcode gas bounds ([`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [`10.5281/zenodo.24856848`](https://doi.org/10.5281/zenodo.24856848)).
   * **24D Niemeier Lattice $A_8^3$, WerreduR & Güneş Dili:** Complete formal specifications (`0 sorry`) across lattice unimodularity ($\chi=24, \ell=9$), horizon complementarity ($B(t)+S(t)=1$), and deterministic morphological parsing.
 
 ### 2. Curated Ecosystem Recognitions & Benchmark Evaluations
