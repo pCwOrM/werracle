@@ -90,7 +90,7 @@ Werracle v2.0 yayında: ~20.7k gaz (< \.0001) ile mikrosaniyelik zincir içi yap
 ### 🧵 Tweet 2 (276 / 280)
 Nasıl çalışıyor?
 
-Milyarlarca parametreyi EVM'e yüklemek yerine Werracle, Mandelbrot kaçış dinamiğinden (z_{n+1} = z_n^2 + c) sürekli karar sınırları üretir.
+Milyarlarca parametreyi EVM'e yüklemek yerine Werracle, karmaşık kuadratik sınır dinamiğinden (z_{n+1} = z_n^2 + c) sürekli karar sınırları üretir.
 
 bytes32 içindeki 24-baytlık tohum (cx, cy, zoom), saf Solidity kodunda sabit noktalı Q16.16 mikro ızgarayı açar.
 

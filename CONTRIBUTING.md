@@ -1,6 +1,6 @@
 # Contributing to Werracle
 
-Thank you for your interest in contributing to **Werracle** — the first zero-storage, machine-native On-Chain AI Decision Oracle and dynamic fee governor for EVM smart contracts!
+Thank you for your interest in contributing to **Werracle** — the first constant-storage, machine-native On-Chain AI Decision Oracle and dynamic fee governor for EVM smart contracts!
 
 We welcome contributions ranging from Solidity gas optimizations, L2 deployments (Arbitrum, Base, Optimism, Polygon, Avalanche), novel Uniswap v4 pool hooks, to simulation battery extensions and documentation.
 

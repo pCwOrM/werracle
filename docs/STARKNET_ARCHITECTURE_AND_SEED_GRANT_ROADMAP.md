@@ -1,4 +1,4 @@
-# 🐺 Werracle on Starknet: STARK-Native Zero-Storage AI Reflex Oracle (Cairo 2.x / Sierra)
+# 🐺 Werracle on Starknet: STARK-Native Constant-Storage AI Reflex Oracle (Cairo 2.x / Sierra)
 ## Official Technical Architecture & Starknet Foundation Seed Grant Screening Dossier
 
 * **Project:** Werracle (`werracle_starknet` v2.1.0)
@@ -57,7 +57,7 @@ Instead of storing neural weight tensors, **Werracle** derives complex, non-line
 ### 2.2 Atomic Flash-Loan Circuit Breakers for Starknet Lending (Vesu, Nostra, zkLend)
 * By invoking `decide_noul(state_hash, risk_score_fp)`, lending pools obtain an atomic, STARK-proven boolean reflex gate (`allowed`, `confidence_bps`). Under extreme flash-loan anomalies, the $\mathbb{Z}/9\mathbb{Z}$ recurrence diverges at step $n \in \{1, 3\}$, **reducing Cairo step consumption by 28% during an active attack**.
 
-### 2.3 Dojo Engine & On-Chain Autonomous Worlds (Zero-Storage Agent Brains)
+### 2.3 Dojo Engine & On-Chain Autonomous Worlds (Constant-Storage Agent Brains)
 * Starknet leads Web3 in fully on-chain games and autonomous worlds via **Dojo**. Giving 10,000 on-chain NPCs individual neural networks is impossible with tensor weights. With Werracle, **every Dojo entity stores its unique behavioral personality in a single `felt252` seed** and executes `decide_choice` (4-way or 8-way tactical action selection) in ~1,420 Cairo steps!
 
 ---

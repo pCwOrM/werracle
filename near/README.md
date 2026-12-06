@@ -24,7 +24,7 @@ However, cross-chain execution creates a catastrophic vulnerability: **Intra-Blo
 * Zero-Knowledge Machine Learning (ZK-ML) introduces **10 to 300 seconds proving latency**, making intra-block reflex defense impossible.
 
 ### 🛡️ The Werracle Solution on NEAR & Aurora
-**Werracle** is the world’s first production-grade, zero-storage on-chain AI decision oracle fitting inside a **single 32-byte storage slot (`bytes32`)**.
+**Werracle** is the world’s first production-grade, constant-storage on-chain AI decision oracle fitting inside a **single 32-byte storage slot (`bytes32`)**.
 
 1. **Sub-Millisecond Intra-Block Execution:** Evaluates continuous non-linear fractal decision boundaries via procedural polynomial escape dynamics ($z_{n+1} = z_n^2 + c$) in **~20,700–21,400 execution gas (< $0.0001 on Aurora)**.
 2. **Native Aurora Deployment:** Runs with zero code changes on **Aurora (EVM on NEAR)**, taking advantage of NEAR's 1-second finality.

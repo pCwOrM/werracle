@@ -1,5 +1,5 @@
 # WERRACLE — EXECUTIVE PITCH & ONE-PAGER
-## Zero-Memory On-Chain AI Decision Oracle | EVM 32-Byte Slot & NEAR Intent Guard
+## Constant-Storage On-Chain AI Decision Oracle | EVM 32-Byte Slot & NEAR Intent Guard
 **Patent Pending: TR 2026/016285 & TR 2026/016633 | Formally Verified in Lean 4 (40 Theorems, 0 Sorry)**  
 *Lead Builder: pcworm.near | ITouch Systems*  
 *Target Tracks: Unstoppable DeFi, AI Security & Defense, Privacy & Private AI, Autonomous Business, AI Swarms*

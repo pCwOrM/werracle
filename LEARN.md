@@ -1,8 +1,8 @@
-# 🎓 Learning Werracle: Zero-Storage On-Chain AI & Dynamic EVM Governance
+# 🎓 Learning Werracle: Constant-Storage On-Chain AI & Dynamic EVM Governance
 
 Welcome to **Werracle** (Wave Error Reflex Oracle)!
 
-This educational guide is built for students, blockchain researchers, and DeFi engineers participating in the **GitHub Education Community Exchange**. It provides hands-on tutorials to understand how zero-storage fractal math, EVM fixed-point arithmetic (Q16.16), and Uniswap v4 dynamic fee hooks work in practice.
+This educational guide is built for students, blockchain researchers, and DeFi engineers participating in the **GitHub Education Community Exchange**. It provides hands-on tutorials to understand how constant-storage fractal math, EVM fixed-point arithmetic (Q16.16), and Uniswap v4 dynamic fee hooks work in practice.
 
 ---
 
@@ -10,7 +10,7 @@ This educational guide is built for students, blockchain researchers, and DeFi e
 
 1. **Why Floating-Point Math Fails on Ethereum:**  
    The Ethereum Virtual Machine (EVM) operates strictly on integers (uint256/int256). Learn how fixed-point arithmetic ($Q16.16$) represents fractional numbers with precision without gas-heavy decimal libraries.
-2. **Zero-Storage Machine Cognition:**  
+2. **Constant-Storage Machine Cognition:**  
    Instead of storing megabytes of neural network weights in expensive EVM storage slots ($20,000$ gas per `SSTORE`), learn how procedural mathematical attractors synthesize decisions in real time using ephemeral memory.
 3. **Flash-Loan & MEV Defense:**  
    How on-chain automated market makers (AMMs) can dynamically adjust swap fees or reject atomic multi-million-dollar borrowing spikes within the very same transaction.

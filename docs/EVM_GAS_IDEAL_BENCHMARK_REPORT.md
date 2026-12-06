@@ -166,7 +166,7 @@ $$\max(\text{Gas}_{\text{Forward Engine}}) = 22,568 \le 24,000 \quad \text{[SATI
 
 $$\Delta \text{Gas}_{\text{Savings}} = 203,806 \text{ gas} \quad (-90.0\% \text{ reduction})$$
 
-- **Zero-Storage Invariant**: Fully preserved (1 single 32-byte slot).
+- **Constant-Storage Invariant**: Fully preserved (1 single 32-byte slot).
 - **Zero-Telemetry Invariant**: Retained (`TELEMETRY_ENABLED = False`).
-- **Nomenclature Standard**: Lean 4 $\mathbb{Z} \pmod 9$ modular dynamics / Tesla 3-6-9 frequency resonance.
+- **Nomenclature Standard**: Lean 4 $\mathbb{Z} \pmod 9$ modular dynamics / Z/9Z Modular Residue Ring frequency resonance.
 - **Verification Battery**: 1000/1000 (100.00%) tests passing.

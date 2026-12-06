@@ -1,5 +1,5 @@
 # WERRACLE — YÖNETİCİ ÖZETİ VE TEK SAYFALIK PITCH (ONE-PAGER)
-## Sıfır Bellekli Zincir Üstü Yapay Zekâ Karar Kâhini | EVM 32-Bayt Slot & NEAR Niyet Koruyucu
+## Sabit-Depolamalı Zincir Üstü Yapay Zekâ Karar Kâhini | EVM 32-Bayt Slot & NEAR Niyet Koruyucu
 **Patent Başvuruları: TR 2026/016285 & TR 2026/016633 | Lean 4 ile Biçimsel Olarak İspatlı (40 Teorem, 0 Sorry)**  
 *Baş Geliştirici: pcworm.near | ITouch Systems*  
 *Hedef Kategoriler: Unstoppable DeFi, AI Security & Defense, Privacy & Private AI, Autonomous Business, AI Swarms*

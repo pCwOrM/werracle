@@ -19,11 +19,11 @@ This document contains pre-formatted Pull Request (PR) snippets, direct 1-click 
 ## ⚡ 2. `johnsonstephan/awesome-uniswap-v4-hooks`
 * **Target Repo:** [https://github.com/johnsonstephan/awesome-uniswap-v4-hooks](https://github.com/johnsonstephan/awesome-uniswap-v4-hooks)
 * **Direct 1-Click Submission Link:** [Submit PR on GitHub](https://github.com/johnsonstephan/awesome-uniswap-v4-hooks/edit/main/README.md) or [Open Issue](https://github.com/johnsonstephan/awesome-uniswap-v4-hooks/issues/new)
-* **PR / Issue Title:** `Add Werracle: Zero-Storage On-Chain AI Decision Oracle & Dynamic Fee Hook`
+* **PR / Issue Title:** `Add Werracle: Constant-Storage On-Chain AI Decision Oracle & Dynamic Fee Hook`
 * **Category:** *Hooks / AMM Security*
 * **Snippet to Add into `README.md`:**
 ```markdown
-- [Werracle](https://github.com/pCwOrM/werracle) - Zero-storage on-chain AI decision oracle that executes intra-block decisions in a single 32-byte slot (~21k gas), featuring a volatility-adaptive Uniswap v4 dynamic fee hook.
+- [Werracle](https://github.com/pCwOrM/werracle) - Constant-storage on-chain AI decision oracle that executes intra-block decisions in a single 32-byte slot (~21k gas), featuring a volatility-adaptive Uniswap v4 dynamic fee hook.
 ```
 
 ---
@@ -35,7 +35,7 @@ This document contains pre-formatted Pull Request (PR) snippets, direct 1-click 
 * **Category:** *Oracles & Math Libraries*
 * **Snippet to Add into `README.md`:**
 ```markdown
-- [Werracle](https://github.com/pCwOrM/werracle) - Zero-Storage on-chain AI decision oracle for EVM smart contracts. Evaluates fixed-point Q16.16 Pareto escape dynamics in pure Solidity bytecode (~21k gas) inside a single 32-byte storage slot.
+- [Werracle](https://github.com/pCwOrM/werracle) - Constant-Storage on-chain AI decision oracle for EVM smart contracts. Evaluates fixed-point Q16.16 Pareto escape dynamics in pure Solidity bytecode (~21k gas) inside a single 32-byte storage slot.
 ```
 
 ---
@@ -47,7 +47,7 @@ This document contains pre-formatted Pull Request (PR) snippets, direct 1-click 
 * **Category:** *Showcase & Projects*
 * **Snippet to Add into `README.md`:**
 ```markdown
-- [Werracle](https://github.com/pCwOrM/werracle) - Production zero-storage on-chain AI decision oracle verified with a 1,000-test deterministic battery and live on a dedicated Foundry Anvil testnet node (Chain ID 4242).
+- [Werracle](https://github.com/pCwOrM/werracle) - Production constant-storage on-chain AI decision oracle verified with a 1,000-test deterministic battery and live on a dedicated Foundry Anvil testnet node (Chain ID 4242).
 ```
 
 ---

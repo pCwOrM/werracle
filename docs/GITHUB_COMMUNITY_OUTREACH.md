@@ -11,9 +11,9 @@ This document lists the high-impact GitHub organizations, repositories, and cura
 * **Target Section:** `Oracles` / `Libraries`
 * **Suggested Entry:**
   ```markdown
-  * [Werracle](https://github.com/pCwOrM/werracle) - Zero-storage On-Chain AI Decision Oracle executing intra-block procedural inference in a single 32-byte slot (~22.5k gas).
+  * [Werracle](https://github.com/pCwOrM/werracle) - Constant-storage On-Chain AI Decision Oracle executing intra-block procedural inference in a single 32-byte slot (~22.5k gas).
   ```
-* **PR Title:** `Add Werracle (Zero-Storage On-Chain AI Decision Oracle)`
+* **PR Title:** `Add Werracle (Constant-Storage On-Chain AI Decision Oracle)`
 
 ### B. `fewwwww/awesome-uniswap-hooks`
 * **Repository:** [https://github.com/fewwwww/awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-hooks)
@@ -64,7 +64,7 @@ This document lists the high-impact GitHub organizations, repositories, and cura
 ### B. `ethereum-optimism/community-hub` (Superchain Builder Showcase)
 * **Forum:** [https://github.com/ethereum-optimism/community-hub/discussions](https://github.com/ethereum-optimism/community-hub/discussions)
 * **Category:** `Showcase`
-* **Post Title:** `Showcase: Werracle - Sub-Cent Zero-Storage AI Decision Oracle for the Superchain`
+* **Post Title:** `Showcase: Werracle - Sub-Cent Constant-Storage AI Decision Oracle for the Superchain`
 
 ### C. `starknet-io/starknet-ecosystem`
 * **Repository:** [https://github.com/starknet-io/starknet-ecosystem](https://github.com/starknet-io/starknet-ecosystem)

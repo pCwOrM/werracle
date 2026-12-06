@@ -71,7 +71,7 @@ Formally bounds the worst-case EVM execution gas of the complete unified pipelin
 - **CERN Zenodo Reference:** [doi:10.5281/zenodo.23045504](https://doi.org/10.5281/zenodo.23045504)
 - **arXiv Canonical Linkage:**
   - `arXiv:2609.38492` [cs.LO] Computational Group Theory in Lean 4
-  - `arXiv:2609.33066` [cs.LG] Zero-Storage Procedural Neural Synthesis via Boundary Dynamics
+  - `arXiv:2609.33066` [cs.LG] Constant-Storage Procedural Neural Synthesis via Boundary Dynamics
   - `arXiv:2609.30719` [cs.CR] Werracle: Sub-Cent Intra-Block Reflex Oracles
   - `arXiv:2609.30115` [cs.NE] Orbital Error Dynamics & Non-Linear Biological Ontologies
 

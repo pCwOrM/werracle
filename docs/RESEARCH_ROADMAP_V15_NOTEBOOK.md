@@ -16,7 +16,7 @@ Bu defter, **Werracle**'ın canlıdaki (v1.0-prod) durumunun ardından gelen **v
 ## 🔬 2. Faz 2: Gelecek Nesil Çekirdek İnovasyonları (Geliştirme Notları)
 
 ### A. Terminoloji ve İsimlendirme Standardı (Nomenclature Protocol)
-* **Gündelik / Eşli Çalışma İsimlendirmesi:** "Tesla 3-6-9"
+* **Gündelik / Eşli Çalışma İsimlendirmesi:** "Z/9Z Modular Residue Ring"
 * **Resmi / Akademik / Lean 4 İsimlendirmesi:** 
   $$\mathbb{Z}/9\mathbb{Z} \text{ (Z mod 9) Discrete Modular Resonance Dynamics}$$
   * Lean 4 formel doğrulama uyumluluğu (`ZMod 9` cebirsel halka yapısı ve $(3)$ temel ideali $\{0, 3, 6\} \subset \mathbb{Z}_9$).

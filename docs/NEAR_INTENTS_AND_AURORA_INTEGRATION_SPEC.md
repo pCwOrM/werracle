@@ -18,7 +18,7 @@ When an intent to swap, bridge, or liquidate across chains is executed, multi-pa
 
 ## 2. The Werracle Architectural Solution
 
-Werracle introduces a zero-storage, procedural boundary derivation engine fitting inside a **single 32-byte storage slot (`bytes32`)**:
+Werracle introduces a constant-storage, procedural boundary derivation engine fitting inside a **single 32-byte storage slot (`bytes32`)**:
 
 ```
 [Target Token Pair Signals] ──> [24-Byte Coordinate Seed Θ = (cx, cy, zoom)]

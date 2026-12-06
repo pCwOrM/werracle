@@ -14,7 +14,7 @@ Werracle'ı GitHub Global Campus üzerinde öğrencilere, araştırmacılara ve 
 ### 📋 Kopyalanıp Yapıştırılacak Proje Bilgileri:
 
 * **Project Title:**  
-  `Werracle: Zero-Storage On-Chain AI Decision Oracle for EVM Smart Contracts`
+  `Werracle: Constant-Storage On-Chain AI Decision Oracle for EVM Smart Contracts`
 
 * **Repository:**  
   `https://github.com/pCwOrM/werracle`
@@ -81,7 +81,7 @@ Aşağıdaki kurumlar Werracle'ın mimarisine (düşük gas, on-chain güvenlik,
 >
 > Today, we're changing this forever.
 >
-> Introducing **Werracle**: The first Zero-Storage On-Chain AI Decision Oracle. 🧵👇
+> Introducing **Werracle**: The first Constant-Storage On-Chain AI Decision Oracle. 🧵👇
 
 **Tweet 2 (Problem):**
 > Why can't current on-chain AI protect against flash-loan attacks?

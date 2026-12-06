@@ -1,5 +1,5 @@
 # 📄 WERRACLE — One-Pager Technical Executive Summary
-### Zero-Storage On-Chain AI Decision Oracle in a Single 32-Byte EVM Storage Slot
+### Constant-Storage On-Chain AI Decision Oracle in a Single 32-Byte EVM Storage Slot
 
 ---
 

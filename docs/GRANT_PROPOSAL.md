@@ -4,7 +4,7 @@
 ---
 
 ## 1. Project Overview
-* **Project Name:** Werracle (Zero-Storage STARK-Native & EVM On-Chain AI Decision Oracle)
+* **Project Name:** Werracle (Constant-Storage STARK-Native & EVM On-Chain AI Decision Oracle)
 * **Lead Applicant:** Volkan Dağlı (ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703), GitHub: [`@pCwOrM`](https://github.com/pCwOrM))
 * **Co-Researchers:** Dr. Zerrin Dağlı (ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425)), Dağhan Dağlı (ORCID: [0009-0003-2492-8313](https://orcid.org/0009-0003-2492-8313))
 * **Repository:** `https://github.com/pCwOrM/werracle`
@@ -57,7 +57,7 @@ Werracle eliminates stored weight matrices entirely. Operating on procedural pol
 ---
 
 ## 5. Ecosystem Impact
-Werracle provides **Starknet** and Ethereum L2 rollups with their first true **native, autonomous, intra-block decision capability**. On Starknet, every Werracle decision is **natively STARK-proven by the sequencer** in ~1,420 Cairo steps without external ZK-ML prover lag, empowering Ekubo liquidity pools against LVR and enabling zero-storage AI brains for Dojo autonomous worlds.
+Werracle provides **Starknet** and Ethereum L2 rollups with their first true **native, autonomous, intra-block decision capability**. On Starknet, every Werracle decision is **natively STARK-proven by the sequencer** in ~1,420 Cairo steps without external ZK-ML prover lag, empowering Ekubo liquidity pools against LVR and enabling constant-storage AI brains for Dojo autonomous worlds.
 
 ---
 

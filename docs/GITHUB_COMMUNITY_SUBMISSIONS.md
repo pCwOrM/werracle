@@ -15,7 +15,7 @@ Dünyanın en popüler Uniswap v4 hook listesi (Uniswap Foundation tarafından r
 
 ### 📋 Eklenecek Satır (Markdown):
 ```markdown
-- [Werracle Chaos-Adaptive Dynamic Fee Hook](https://github.com/pCwOrM/werracle/blob/main/contracts/hooks/WerracleFeeHook.sol): A zero-storage Uniswap v4 dynamic fee hook evaluating real-time orderbook chaos using polynomial escape dynamics and procedural boundary geometry (~23k gas). Dynamically adjusts LP fees between 0.05% and 0.50% atomically inside the swap.
+- [Werracle Chaos-Adaptive Dynamic Fee Hook](https://github.com/pCwOrM/werracle/blob/main/contracts/hooks/WerracleFeeHook.sol): A constant-storage Uniswap v4 dynamic fee hook evaluating real-time orderbook chaos using polynomial escape dynamics and procedural boundary geometry (~23k gas). Dynamically adjusts LP fees between 0.05% and 0.50% atomically inside the swap.
 ```
 
 ### 📝 PR Açıklaması (PR Body):
@@ -46,7 +46,7 @@ GitHub üzerindeki en köklü ve en çok yıldızlı (~6.5k stars) Solidity ara�
 
 ### 📋 Eklenecek Satır (Markdown):
 ```markdown
-- [pCwOrM/werracle](https://github.com/pCwOrM/werracle) - Zero-storage on-chain AI decision oracle fitting inside a single 32-byte slot with pure Q16.16 fixed-point math.
+- [pCwOrM/werracle](https://github.com/pCwOrM/werracle) - Constant-storage on-chain AI decision oracle fitting inside a single 32-byte slot with pure Q16.16 fixed-point math.
 ```
 
 ### 📝 PR Açıklaması (PR Body):
@@ -64,7 +64,7 @@ Werracle is an open-source, machine-native decision engine for EVM smart contrac
 
 * **Hedef Pano:** [`https://github.com/Uniswap/v4-core/discussions`](https://github.com/Uniswap/v4-core/discussions)
 * **Kategori:** *Show and Tell* / *Ideas*
-* **Başlık:** `Showcase: WerracleFeeHook — Zero-Storage Chaos-Adaptive Dynamic Fee Hook in ~23k gas`
+* **Başlık:** `Showcase: WerracleFeeHook — Constant-Storage Chaos-Adaptive Dynamic Fee Hook in ~23k gas`
 
 ### 📝 Konu İçeriği (Discussion Body):
 ```markdown
