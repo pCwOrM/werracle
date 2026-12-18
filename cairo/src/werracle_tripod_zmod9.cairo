@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSL-1.1
 // WerracleTripodZMod9 for Starknet (Cairo 2.x / Sierra)
-// Zero-Storage STARK-Native On-Chain AI Decision Oracle
+// Constant-Storage (O(1) / 24-Byte) STARK-Native On-Chain AI Decision Oracle (Experimental Port)
 // Single-Slot Seed Architecture + Sparse 12-Point Harmonic Tripod (Z mod 9)
 
 use starknet::ContractAddress;

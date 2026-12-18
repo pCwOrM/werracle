@@ -1,10 +1,10 @@
 # 🐺 Werracle on Starknet: STARK-Native Constant-Storage AI Reflex Oracle (Cairo 2.x / Sierra)
-## Official Technical Architecture & Starknet Foundation Seed Grant Screening Dossier
+## Technical Architecture Note (Experimental Cairo 2.x / Sierra Port)
 
-* **Project:** Werracle (`werracle_starknet` v2.1.0)
-* **Grant Track:** Starknet Foundation Seed Grant (Status: **🔬 In Screening** — Advanced Oct 14, 2026)
-* **Lead Researcher:** Volkan Dağlı (`@pCwOrM`, ORCID: `0009-0000-1587-8703`)
-* **Co-Researchers:** Zerrin Dağlı, Dağhan Dağlı (ITouch Systems Research Group — Çukurova Üniversitesi Teknokent)
+* **Project:** Werracle (`werracle_starknet` v2.1.0, Experimental Reference Port)
+* **Grant Status:** Starknet Foundation Seed Grant (2026 round: **Not Funded**, closed Dec 18, 2026). Core engineering remains focused on production EVM (Base L2, Ethereum Mainnet, Uniswap v4, Morpho Blue) and NEAR/Aurora infrastructure; this Cairo package is preserved as an exploratory reference port.
+* **Lead Researcher:** Volkan Dagli (`@pCwOrM`, ORCID: `0009-0000-1587-8703`)
+* **Co-Researchers:** Zerrin Dagli, Daghan Dagli (Anadolu University, Mersin University, Toros University, ITouch Systems (Cukurova University Technopark))
 * **Cairo Package Path:** [`cairo/`](../cairo/) ([`Scarb.toml`](../cairo/Scarb.toml), [`werr_math.cairo`](../cairo/src/werr_math.cairo), [`werracle_tripod_zmod9.cairo`](../cairo/src/werracle_tripod_zmod9.cairo), [`ekubo_werracle_extension.cairo`](../cairo/src/ekubo_werracle_extension.cairo))
 * **Machine-Checked Formal Verification:** Lean 4 (`v4.34.1`, Mathlib4, **40 Theorems, 0 `sorry` axioms**) — [`formal_proofs/`](../formal_proofs/)
 * **Published Preprints:** [arXiv:2609.30719](https://arxiv.org/abs/2609.30719) &bull; [arXiv:2609.33066](https://arxiv.org/abs/2609.33066) &bull; [Zenodo 10.5281/zenodo.22942598](https://doi.org/10.5281/zenodo.22942598)
@@ -85,7 +85,7 @@ Every Cairo function in [`cairo/src/werr_math.cairo`](../cairo/src/werr_math.cai
 
 ---
 
-## 5. Starknet Seed Grant Execution Roadmap & Deliverables
+## 5. Reference Port Scope & Archived Milestones
 
 | Milestone | Deliverable | Status |
 | :--- | :--- | :---: |

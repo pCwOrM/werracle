@@ -68,7 +68,7 @@ This document lists the high-impact GitHub organizations, repositories, and cura
 
 ### C. `starknet-io/starknet-ecosystem`
 * **Repository:** [https://github.com/starknet-io/starknet-ecosystem](https://github.com/starknet-io/starknet-ecosystem)
-* **Purpose:** Ecosystem registry entry aligned with our active Starknet Seed Grant application.
+* **Purpose:** Optional ecosystem registry reference for the experimental Cairo 2.x port (`cairo/`).
 
 ---
 

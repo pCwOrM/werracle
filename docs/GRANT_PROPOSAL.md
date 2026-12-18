@@ -1,5 +1,5 @@
 # 🏛️ Formal Grant Proposal: Werracle On-Chain AI Decision Oracle
-### Target Grants: Starknet Foundation (Seed Grant — 🔬 In Screening), Flashbots Research, Ethereum Foundation (ESP), Base Ecosystem Fund, Arbitrum Foundation
+### Target Grants: Flashbots Research, Ethereum Foundation (ESP), Base Ecosystem Fund, Uniswap Foundation, Arbitrum Foundation
 
 ---
 

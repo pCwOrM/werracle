@@ -3,7 +3,7 @@ name = "werracle_starknet"
 version = "2.1.0"
 edition = "2024_07"
 authors = ["Volkan Dağlı <pcworm@pcworm.net>", "Zerrin Dağlı", "Dağhan Dağlı"]
-description = "Werracle: Zero-Storage STARK-Native On-Chain AI Reflex Oracle, Sparse Multi-Scale Harmonic Tripod (Z mod 9), and Ekubo Protocol Dynamic LVR Fee Extension for Starknet (Cairo 2 / Sierra)"
+description = "Werracle: Constant-Storage (O(1) / 24-Byte) STARK-Native On-Chain AI Reflex Oracle, Sparse Multi-Scale Harmonic Tripod (Z/9Z), and Ekubo Protocol Dynamic LVR Fee Extension prototype for Starknet (Cairo 2 / Sierra)"
 license-file = "../LICENSE"
 repository = "https://github.com/pCwOrM/werracle"
 

@@ -14,7 +14,7 @@
 [![OEV v2 Concept DOI](https://img.shields.io/badge/OEV_v2_Concept_DOI-10.5281%2Fzenodo.23623588-024dad.svg)](https://doi.org/10.5281/zenodo.23623588)
 [![HF OEV Dataset](https://img.shields.io/badge/%F0%9F%A4%97_HF_Dataset-werracle--oev--liquidation--2026_(1.16k%2B)-ffcc00.svg)](https://huggingface.co/datasets/pCwOrM/werracle-oev-liquidation-dataset-2026)
 [![Base Mainnet: Werrium (WERR)](https://img.shields.io/badge/Base_Mainnet-Werrium_(%24WERR)_0xFfa2...96d2-0052ff.svg)](https://basescan.org/address/0xFfa2c95b68B76af00FBD84295cBA5e5268a996d2)
-[![Starknet Grant: In Screening](https://img.shields.io/badge/Starknet_Seed_Grant-In_Screening_(Cairo_2.x)-8b5cf6.svg)](docs/STARKNET_ARCHITECTURE_AND_SEED_GRANT_ROADMAP.md)
+[![Cairo 2.x Port: Experimental](https://img.shields.io/badge/Cairo_2.x-Experimental_Prototype-64748b.svg)](docs/STARKNET_ARCHITECTURE_AND_SEED_GRANT_ROADMAP.md)
 [![GAP Phase 3 (v0.3.0)](https://img.shields.io/badge/GAP_Phase_3_(v0.3.0)-30_Theorems_%7C_Rung_4a_100%2F100-10b981.svg)](https://doi.org/10.5281/zenodo.24448459)
 [![Live Radar](https://img.shields.io/badge/Live_Telemetry-radar.werracle.com-38bdf8.svg)](https://radar.werracle.com)
 
@@ -314,7 +314,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
   * **WerrTreasuryTimelock (Vesting & Cliff):** [`0x839A6d7E726D60EA2B587e793aE36342297e8C63`](https://basescan.org/address/0x839A6d7E726D60EA2B587e793aE36342297e8C63) (`40,000,000 WERR` locked).
   * **Aerodrome Finance DEX Liquidity Pools (Base Mainnet):** [`vAMM-WERR/USDC`](https://basescan.org/address/0xdA15b610f7De7A494CD1F7f80B6B73E8b34108A5) & [`vAMM-WERR/WETH`](https://basescan.org/address/0x53D7Ff2ef9B02860bf9F476602832f75594Bfa06).
 * **🌐 Multi-Chain Testnets & Grant Tracks:**
-  * **Starknet Foundation Seed Grant (*In Screening*):** Cairo 2.x / Sierra `WerracleTripodZMod9` (`single felt252` seed, `~1,420 Cairo steps`, Ekubo v2 LVR extension).
+  * **Starknet Cairo 2.x Prototype (*Experimental Port*):** Reference Cairo 2.x / Sierra `WerracleTripodZMod9` source (`cairo/`), kept as an exploratory non-EVM port while core engineering focuses on live EVM, Base L2, Morpho Blue, Uniswap v4, and NEAR/Aurora production rails.
   * **Ethereum Sepolia Testnet (`Chain ID: 11155111`):** `Werrium ($WERR)` at [`0xe6ecc9575B4D52642c55FCf64E8E2d3baa6e6EF7`](https://sepolia.etherscan.io/address/0xe6ecc9575B4D52642c55FCf64E8E2d3baa6e6EF7) & `Werracle` live liquidation arbitrage telemetry.
   * **NEAR Aurora Testnet (`Chain ID: 1313161555`) & Bare-Metal EVM Node (`Chain ID: 4242`):** Live `Werracle.sol` & `WerracleFeeHook.sol` deployments ([`radar.werracle.com`](https://radar.werracle.com)).
   * **Active Research Proposals:** Flashbots MEV Research ([`FRP #205`](https://github.com/flashbots/mev-research/pull/205) & [`PR #206`](https://github.com/flashbots/mev-research/pull/206)), Morpho DAO (`MIP-81` OEV Observatory), Uniswap v4 / Unichain Hook Grants.
